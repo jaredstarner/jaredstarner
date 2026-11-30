@@ -9,9 +9,9 @@ Hey, welcome to my GitHub Profile. Most of my work lives in private repos; exper
 
 **Latest experiments**
 <!-- experiments:start -->
+- [Forty-two degrees](https://thesandbox.page/forty-two-degrees/ "An explorable essay on the rainbow, with every colour on it worked out from the light a sphere of water sends back: move the sun, trace a ray through a drop, change the size of the rain, and turn a polarising filter until the bow goes out."): an explorable essay on the…
 - [Halflight](https://thesandbox.page/halflight/ "A two-minute real-time demo in the demoscene tradition: a setup screen, a precalc bar, then four ray-marched scenes of concrete and light (an orb igniting in the dark, a colonnade of sodium lamps, a floor of pistons, a monolith at dawn that breaks apart and twists into a spiral) cut to a song in F minor played by a synthesizer written for the page."): a two-minute real-time demo in the…
 - [Tracing floor](https://thesandbox.page/tracing-floor/ "A master mason's plaster floor, a pair of compasses, and a straightedge: set out gothic windows from nothing but arcs and lines, from a single lancet through two lights, a circle, and four foils to a rose of six petals, then watch each one cut in stone, glazed, and lit from behind."): a master mason's plaster floor
-- [Woodblock weather](https://thesandbox.page/woodblock-weather/ "The weather where you are, cut into blocks and printed one colour at a time like a Japanese woodblock print: a graded Prussian-blue sky, rain in fine lines, snow left as bare embossed paper, and mica that glints as you move; drag along the week to print the forecast hour by hour."): the weather where you are
 <!-- experiments:end -->
 
 <a href="https://www.credly.com/badges/04e8a3e0-7407-4dc6-ba24-8ac551aa67cf/public_url"><img align="left" width="60" src="assets/gen-ai-leader.png" alt="Google Cloud Generative AI Leader badge"></a>
