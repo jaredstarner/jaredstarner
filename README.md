@@ -9,9 +9,9 @@ Hey, welcome to my GitHub Profile. Most of my work lives in private repos; exper
 
 **Latest experiments**
 <!-- experiments:start -->
+- [Windward](https://thesandbox.page/windward/ "A dinghy race on a gusty afternoon against five other boats: start on the gun, beat up to the windward mark through the wind shifts and the dark patches of breeze crossing the water, and run back down to the finish, with every sail, heel, and capsize worked out from the wind."): a dinghy race on a gusty afternoon…
 - [Tesserae](https://thesandbox.page/tesserae/ "A mosaic workshop: choose a painting, or bring your own picture, and watch it set in tesserae of stone, glass, and gold, outlines first and then row after row along every edge, under a lamp you carry across it to make the gold catch."): a mosaic workshop
 - [Twenty squares](https://thesandbox.page/twenty-squares/ "The race game from the royal graves at Ur, on a board of shell, lapis, and red limestone: throw four pyramid dice, run seven pieces down your lane and through the middle row, knock your opponent's pieces home, and land on the rosettes to throw again."): the race game from the royal…
-- [Slow burn](https://thesandbox.page/slow-burn/ "A sheet of writing paper hung up in a dark room, with a letter on it you can rewrite: strike a match and the fire climbs it, scorching the dark ink first, while every line it hasn't reached stays live text you can still type into."): a sheet of writing paper hung up in a…
 <!-- experiments:end -->
 
 <a href="https://www.credly.com/badges/04e8a3e0-7407-4dc6-ba24-8ac551aa67cf/public_url"><img align="left" width="60" src="assets/gen-ai-leader.png" alt="Google Cloud Generative AI Leader badge"></a>
