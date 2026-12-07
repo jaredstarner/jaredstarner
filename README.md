@@ -9,9 +9,9 @@ Hey, welcome to my GitHub Profile. Most of my work lives in private repos; exper
 
 **Latest experiments**
 <!-- experiments:start -->
+- [Rose engine](https://thesandbox.page/rose-engine/ "A watch dial on an engine-turning lathe: choose a rosette, set the rock, the worm, and the pitch, and turn the crank until a guilloché pattern is cut into the silver one groove at a time, then fire coats of translucent enamel over it and move the lamp to watch the cuts flash through the glass."): a watch dial on an engine-turning lathe
 - [The Voder](https://thesandbox.page/voder/ "The talking machine Bell Labs showed at the 1939 World's Fair, to play from your keyboard: ten keys open ten filters on a buzz or a hiss, a wrist bar swaps one for the other, a pedal sets the pitch, and a paper roll scores six phrases from vowels to a full greeting, then sets what you played beside what the operator played."): the talking machine Bell Labs showed at…
 - [Windward](https://thesandbox.page/windward/ "A dinghy race on a gusty afternoon against five other boats: start on the gun, beat up to the windward mark through the wind shifts and the dark patches of breeze crossing the water, and run back down to the finish, with every sail, heel, and capsize worked out from the wind."): a dinghy race on a gusty afternoon…
-- [Tesserae](https://thesandbox.page/tesserae/ "A mosaic workshop: choose a painting, or bring your own picture, and watch it set in tesserae of stone, glass, and gold, outlines first and then row after row along every edge, under a lamp you carry across it to make the gold catch."): a mosaic workshop
 <!-- experiments:end -->
 
 <a href="https://www.credly.com/badges/04e8a3e0-7407-4dc6-ba24-8ac551aa67cf/public_url"><img align="left" width="60" src="assets/gen-ai-leader.png" alt="Google Cloud Generative AI Leader badge"></a>
