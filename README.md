@@ -9,9 +9,9 @@ Hey, welcome to my GitHub Profile. Most of my work lives in private repos; exper
 
 **Latest experiments**
 <!-- experiments:start -->
+- [Unknot](https://thesandbox.page/unknot/ "Loops of cotton rope thrown down tangled on a walnut bench: drag the rope, and whatever you pick up lifts over the rope beneath it, until a loop lies flat with no crossings, or until you are sure it never will and call it knotted, when the rope is dyed to prove you right."): loops of cotton rope thrown down tangled…
 - [Cairn](https://thesandbox.page/cairn/ "A summit cairn that every visitor adds one stone to: pick yours from the scree, carry it up, and balance it on the pile everyone before you built, where it stays for everyone after; anyone else on the hill at the same moment watches you carry it, and the light and weather follow your own clock and the season."): a summit cairn that every visitor adds one…
 - [Tofu](https://thesandbox.page/tofu/ "Every character Unicode has numbered, all 1,114,112 code points laid out as a map and drawn one by one with the fonts on your own device: watch the map fill in, find the scripts and symbols your machine has no shape for, which come up as empty boxes called tofu, and play the standard back to 1993 to watch the world's writing join it."): every character Unicode has numbered
-- [Rose engine](https://thesandbox.page/rose-engine/ "A watch dial on an engine-turning lathe: choose a rosette, set the rock, the worm, and the pitch, and turn the crank until a guilloché pattern is cut into the silver one groove at a time, then fire coats of translucent enamel over it and move the lamp to watch the cuts flash through the glass."): a watch dial on an engine-turning lathe
 <!-- experiments:end -->
 
 <a href="https://www.credly.com/badges/04e8a3e0-7407-4dc6-ba24-8ac551aa67cf/public_url"><img align="left" width="60" src="assets/gen-ai-leader.png" alt="Google Cloud Generative AI Leader badge"></a>
