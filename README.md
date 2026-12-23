@@ -9,9 +9,9 @@ Hey, welcome to my GitHub Profile. Most of my work lives in private repos; exper
 
 **Latest experiments**
 <!-- experiments:start -->
+- [Balloon animals](https://thesandbox.page/balloon-animals/ "A hand pump and a bag of long twisting balloons: pump one up, twist it into bubbles, lock the twists together, and a dog, a giraffe, a mouse, or a sword takes shape from nothing but air pressure pushing the bubbles apart, until you stand it on the floor or twist one bubble too many."): a hand pump and a bag of long…
 - [Blackout](https://thesandbox.page/blackout/ "Today's front page, set fresh from Wikipedia as a broadsheet, and a felt-tip marker: black out every word you don't want until a poem is left, or circle the ones you want in pencil and let the marker take the rest, then send the poem on as a link."): today's front page
 - [Thin ice](https://thesandbox.page/thin-ice/ "A night skate across a lake that froze four days ago, with a lamp on the far shore and two currents in the way: black ice sings under a blade, higher as it gets thinner, so you find the crossing by ear, throw stones ahead to sound it out, and watch for the cracks."): a night skate across a lake that froze…
-- [Nothing up my sleeve](https://thesandbox.page/nothing-up-my-sleeve/ "Four card tricks by a web page that never touches the deck: you count, cut, shuffle, turn, and tear the cards yourself, and everything that happens was written down and sealed in an envelope before you began, with the letter's SHA-256 printed on the front so it can't be swapped."): four card tricks by a web…
 <!-- experiments:end -->
 
 <a href="https://www.credly.com/badges/04e8a3e0-7407-4dc6-ba24-8ac551aa67cf/public_url"><img align="left" width="60" src="assets/gen-ai-leader.png" alt="Google Cloud Generative AI Leader badge"></a>
